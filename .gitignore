@@ -1,0 +1,8 @@
+__pycache__/
+*.pkl
+*.pyc
+data/raw/
+node_modules/
+dist/
+.env
+*.log
