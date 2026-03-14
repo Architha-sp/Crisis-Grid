@@ -1,0 +1,5 @@
+{
+  "api_url": "https://p6hawtrvdg.execute-api.us-east-1.amazonaws.com/analyze",
+  "sns_arn": "arn:aws:sns:us-east-1:371726674207:crisis-grid-alerts",
+  "region": "us-east-1"
+}
